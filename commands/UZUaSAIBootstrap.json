@@ -1,0 +1,47 @@
+{
+  "clean": true,
+  "flashlightBotClasses": [
+    "DERPBot",
+    "HERPBot"
+  ],
+  "flashlightHumanClasses": [
+    "AltisShotgunner",
+    "Bogus_FormerCaptain",
+    "BPXTrooper",
+    "CombatJackboot",
+    "DMRTrooper",
+    "DoomedZombieShotgunner",
+    "GreelyShortgunner",
+    "HDLiberatorZombie",
+    "HDOperator",
+    "HDREZombieman",
+    "HLARTrooper",
+    "MinervaZombie",
+    "PB_ACRZombie",
+    "PB_ColtSMGZombie",
+    "PB_DozerZombie",
+    "PB_UndeadHomeslice",
+    "RiotCopZombie",
+    "StenZombie",
+    "TenMilHomeboy",
+    "TenMilRifleman",
+    "UMPZombie",
+    "USPHomeboy",
+    "VeraZombie",
+    "VulcanetteZombie",
+    "ZombieShotgunner",
+    "ZombieStormTrooper",
+    "ZombieTrogTrooper"
+  ],
+  "flashlightOtherClasses": [
+    "Balor",
+    "BalorBase",
+    "Behemoth",
+    "Bogus_Annihilator",
+    "HDAnnihilator",
+    "HDCyberGunner",
+    "HDREArachnotron",
+    "SatanRobo",
+    "Spiderdemon"
+  ]
+}

@@ -1,7 +1,8 @@
 configureAmmoBoxSpawnPoolHandler => commands/UZAmmoBoxes.json
 configureAmmoUsesHandler => commands/UZAmmoUsers.json
-configureStorageItemListHandler => commands/UZStorageItemListFilters.json
 configureMerchants => commands/UZMerchants.json
 configureSpawnHandler => commands/UZSpawnTables.json
 configureSpicyAirHandler => commands/UZSpicyAir.json
+configureStorageItemListHandler => commands/UZStorageItemListFilters.json
+configureUaSAIBootstrap => commands/UZUaSAIBootstrap.json
 configureWeaponCrateSpawnPoolHandler => commands/UZWeaponCrates.json

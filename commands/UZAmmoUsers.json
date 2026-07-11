@@ -388,6 +388,15 @@
             ]
         },
         {
+            "ammoName": "HDMicroCell",
+            "users": [
+                "HDCharger",
+                "HDFlashlight",
+                "HDStunGun",
+                "PhazerPistol"
+            ]
+        },
+        {
             "ammoName": "HDNDMLoose",
             "users": [
                 "HDBreakerp90",

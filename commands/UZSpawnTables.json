@@ -1034,8 +1034,13 @@
       "tableName": "CellReplaces",
       "entries": [
         {
-          "name": "ChargerRandom",
+          "name": "MicroCellChargerRandom",
           "weight": 16,
+          "persists": true
+        },
+        {
+          "name": "HDMicroCell",
+          "weight": 8,
           "persists": true
         },
         {
@@ -1607,7 +1612,7 @@
           "persists": true
         },
         {
-          "name": "HDFlashlight",
+          "name": "MicroCellFlashlightRandom",
           "chance": 3,
           "persists": true
         },
@@ -4605,7 +4610,7 @@
       "replaces": false,
       "entries": [
         {
-          "name": "HDFlashlight",
+          "name": "MicroCellFlashlightRandom",
           "chance": 26,
           "persists": true,
           "replaces": false
@@ -4618,7 +4623,7 @@
       "replaces": false,
       "entries": [
         {
-          "name": "HDFlashlight",
+          "name": "MicroCellFlashlightRandom",
           "chance": 26,
           "persists": true,
           "replaces": false

@@ -1190,6 +1190,13 @@
           "name": "$MERCH_CAT_AMMO_MISC",
           "items": [
             {
+              "item": "HDMicroCell",
+              "icon": "MCLLA0",
+              "displayName": "$MERCH_TAG_MICROCELL",
+              "basePrice": 10,
+              "flavorText": "$MERCH_FLAVOR_MICROCELL"
+            },
+            {
               "item": "HDBattery",
               "icon": "CELLA0",
               "displayName": "$MERCH_TAG_BATTERY",

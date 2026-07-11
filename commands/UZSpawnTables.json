@@ -2033,12 +2033,12 @@
           "persists": true
         },
         {
-          "name": "HDCyberGunner",
+          "name": "HDAnnihilator",
           "weight": 10,
           "persists": true
         },
         {
-          "name": "HDAnnihilator",
+          "name": "HDCyberGunner",
           "weight": 5,
           "persists": true
         },

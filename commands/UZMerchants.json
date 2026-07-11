@@ -715,7 +715,7 @@
             },
             {
               "item": "HDFlashlight",
-              "icon": "DDFLA0",
+              "icon": "HDFLA0",
               "displayName": "$MERCH_TAG_DDZFLASHLIGHT",
               "chance": 1,
               "basePrice": 50,

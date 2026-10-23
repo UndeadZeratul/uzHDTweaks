@@ -1528,6 +1528,11 @@
           "persists": true
         },
         {
+          "name": "UZHoloDupe",
+          "weight": 5,
+          "persists": true
+        },
+        {
           "name": "HDBlurSphere",
           "weight": 1,
           "persists": true
@@ -1612,8 +1617,19 @@
           "persists": true
         },
         {
+          "name": "HDMicroCell",
+          "weight": 4,
+          "persists": true
+        },
+        {
           "name": "MicroCellFlashlightRandom",
           "chance": 3,
+          "persists": true
+        },
+        {
+          "name": "HDBattery",
+          "weight": 2,
+          "chance": 128,
           "persists": true
         },
         {

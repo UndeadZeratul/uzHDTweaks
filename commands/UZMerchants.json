@@ -455,6 +455,14 @@
               "flavorText": "$MERCH_FLAVOR_MEDICALSCANNER"
             },
             {
+              "item": "VirBurnHeal",
+              "icon": "VBRNA0",
+              "displayName": "$MERCH_TAG_BURNHEAL",
+              "chance": 1,
+              "basePrice": 20,
+              "flavorText": "$MERCH_FLAVOR_BURNHEAL"
+            },
+            {
               "item": "PortableSuperStimpack",
               "icon": "SSTMA0",
               "displayName": "$MERCH_TAG_SUPERSTIM",
@@ -611,6 +619,14 @@
               "displayName": "$MERCH_TAG_RIOTSHIELD",
               "basePrice": 225,
               "flavorText": "$MERCH_FLAVOR_RIOTSHIELD"
+            },
+            {
+              "item": "VirShieldBadge",
+              "icon": "SHLBA0",
+              "displayName": "$MERCH_TAG_SBADGE",
+              "basePrice": 256,
+              "chance": 0.5,
+              "flavorText": "$MERCH_FLAVOR_SBADGE"
             },
             {
               "item": "HDPersonalShieldGenerator",
@@ -806,6 +822,13 @@
               "flavorText": "$MERCH_FLAVOR_GYROSTABILIZER"
             },
             {
+              "item": "VirBatteryDynamo",
+              "icon": "BTRDY0",
+              "displayName": "$MERCH_TAG_BATDYNAMO",
+              "basePrice": 175,
+              "flavorText": "$MERCH_FLAVOR_BATDYNAMO"
+            },
+            {
               "item": "gretchencounter",
               "icon": "KGCPA0",
               "displayName": "$MERCH_TAG_GRETCHENCOUNTER",
@@ -853,11 +876,18 @@
           "name": "$MERCH_CAT_ITEM_STORAGE",
           "items": [
             {
-              "item": "WildHalfPack",
-              "icon": "HPAKA0",
-              "displayName": "$MERCH_TAG_HALFPACK",
-              "basePrice": 120,
-              "flavorText": "$MERCH_FLAVOR_HALFPACK"
+              "item": "VirFannyPack",
+              "icon": "FNNYA0",
+              "displayName": "$MERCH_TAG_FANNY",
+              "basePrice": 65,
+              "flavorText": "$MERCH_FLAVOR_FANNY"
+            },
+            {
+              "item": "VirBombBag",
+              "icon": "BBAGA0",
+              "displayName": "$MERCH_TAG_BBAG",
+              "basePrice": 90,
+              "flavorText": "$MERCH_FLAVOR_BBAG"
             },
             {
               "item": "UaS_WildAmmoPouch",
@@ -872,6 +902,13 @@
               "displayName": "$MERCH_TAG_ASSAULTPACK",
               "basePrice": 120,
               "flavorText": "$MERCH_FLAVOR_ASSAULTPACK"
+            },
+            {
+              "item": "WildHalfPack",
+              "icon": "HPAKA0",
+              "displayName": "$MERCH_TAG_HALFPACK",
+              "basePrice": 120,
+              "flavorText": "$MERCH_FLAVOR_HALFPACK"
             },
             {
               "item": "WildBackpack",
@@ -1126,6 +1163,14 @@
               "displayName": "$MERCH_TAG_XSHELL",
               "basePrice": 45,
               "flavorText": "$MERCH_FLAVOR_XSHELL"
+            },
+            {
+              "item": "ReusableFlechetteShellBox",
+              "amount": 1,
+              "icon": "SFBXA0",
+              "displayName": "$MERCH_TAG_FLECHETTESHELL",
+              "basePrice": 45,
+              "flavorText": "$MERCH_FLAVOR_FLECHETTESHELL"
             }
           ]
         },
@@ -1478,13 +1523,6 @@
           "name": "$MERCH_CAT_EXPLOSIVE_GRENADE",
           "items": [
             {
-              "item": "HDCO2GrenadeAmmo",
-              "icon": "CO22A0",
-              "displayName": "$MERCH_TAG_CO2NADE",
-              "basePrice": 15,
-              "flavorText": "$MERCH_FLAVOR_CO2NADE"
-            },
-            {
               "item": "HDDynamiteAmmo",
               "icon": "DYNAA0",
               "displayName": "$MERCH_TAG_DYNAMITE",
@@ -1511,6 +1549,13 @@
               "displayName": "$MERCH_TAG_IMPACTGRENADE",
               "basePrice": 30,
               "flavorText": "$MERCH_FLAVOR_IMPACTGRENADE"
+            },
+            {
+              "item": "HDCO2GrenadeAmmo",
+              "icon": "CO22A0",
+              "displayName": "$MERCH_TAG_CO2NADE",
+              "basePrice": 35,
+              "flavorText": "$MERCH_FLAVOR_CO2NADE"
             },
             {
               "item": "HDGasGrenadeAmmo",
@@ -1650,10 +1695,24 @@
               "flavorText": "$MERCH_FLAVOR_KHARON"
             },
             {
+              "item": "VirPartisan",
+              "icon": "PRTZY0",
+              "displayName": "$MERCH_TAG_PARTISAN",
+              "basePrice": 215,
+              "flavorText": "$MERCH_FLAVOR_PARTISAN"
+            },
+            {
+              "item": "VirHalbert",
+              "icon": "HALBY0",
+              "displayName": "$MERCH_TAG_HALBERT",
+              "basePrice": 315,
+              "flavorText": "$MERCH_FLAVOR_HALBERT"
+            },
+            {
               "item": "VirSabre",
               "icon": "SBRPB0",
               "displayName": "$MERCH_TAG_SABRE",
-              "basePrice": 450,
+              "basePrice": 430,
               "flavorText": "$MERCH_FLAVOR_SABRE"
             }
           ]
@@ -1883,6 +1942,13 @@
               "displayName": "$MERCH_TAG_HUNTER",
               "basePrice": 200,
               "flavorText": "$MERCH_FLAVOR_HUNTER"
+            },
+            {
+              "item": "UZSPAS",
+              "icon": "SPSPA0",
+              "displayName": "$MERCH_TAG_SPAS12",
+              "basePrice": 250,
+              "flavorText": "$MERCH_FLAVOR_SPAS12"
             },
             {
               "item": "HDDelivererShotgun",
@@ -2505,6 +2571,13 @@
               "displayName": "$MERCH_TAG_CACODEMONPLUSHIE",
               "basePrice": 1000,
               "flavorText": "$MERCH_FLAVOR_CACODEMONPLUSHIE"
+            },
+            {
+              "item": "VirScythe",
+              "icon": "DTSCZ0",
+              "displayName": "$MERCH_TAG_SCYTHE",
+              "basePrice": 1000,
+              "flavorText": "$MERCH_FLAVOR_SCYTHE"
             },
             {
               "item": "HDInvulnerabilitySphere",

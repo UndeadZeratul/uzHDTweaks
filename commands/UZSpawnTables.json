@@ -130,7 +130,17 @@
           "persists": true
         },
         {
+          "name": "HDSpentFlechetteShell",
+          "weight": 9,
+          "persists": true
+        },
+        {
           "name": "ReusableShellBoxEmpty",
+          "weight": 9,
+          "persists": true
+        },
+        {
+          "name": "ReusableFlechetteShellBoxEmpty",
           "weight": 9,
           "persists": true
         },
@@ -151,6 +161,11 @@
         },
         {
           "name": "HDFumblingShell",
+          "weight": 8,
+          "persists": true
+        },
+        {
+          "name": "HDFumblingFlechetteShell",
           "weight": 8,
           "persists": true
         },
@@ -637,14 +652,29 @@
           "persists": true
         },
         {
+          "type": "nested",
+          "name": "Slogstin.SabreDrop",
+          "weight": 10,
+          "persists": true
+        },
+        {
+          "name": "VirHalbert",
+          "weight": 10,
+          "persists": true
+        },
+        {
+          "name": "VirPartisan",
+          "weight": 10,
+          "persists": true
+        },
+        {
           "name": "Lumberjack",
           "weight": 5,
           "persists": true
         },
         {
-          "type": "nested",
-          "name": "Slogstin.SabreDrop",
-          "weight": 5,
+          "name": "VirScythe",
+          "weight": 1,
           "persists": true
         }
       ]
@@ -977,17 +1007,22 @@
         },
         {
           "name": "SlayerRandom",
-          "weight": 3,
+          "weight": 4,
           "persists": true
         },
         {
           "type": "nested",
           "name": "WildAltis",
-          "weight": 3,
+          "weight": 4,
           "persists": true
         },
         {
           "name": "GreelySpawn",
+          "weight": 3,
+          "persists": true
+        },
+        {
+          "name": "UZSPASRandom",
           "weight": 2,
           "persists": true
         },
@@ -1009,21 +1044,26 @@
       "entries": [
         {
           "name": "HD_M14K_Random",
-          "weight": 16,
+          "weight": 10,
           "persists": true
         },
         {
           "name": "LiberatorRandom",
-          "weight": 2,
+          "weight": 4,
           "persists": true
         },
         {
           "name": "HD_FNFAL",
-          "weight": 1,
+          "weight": 3,
           "persists": true
         },
         {
           "name": "WyvernRandom",
+          "weight": 2,
+          "persists": true
+        },
+        {
+          "name": "BrontornisSpawner",
           "weight": 1,
           "persists": true
         }
@@ -1033,11 +1073,6 @@
       "spawnName": "Cell",
       "tableName": "CellReplaces",
       "entries": [
-        {
-          "name": "MicroCellChargerRandom",
-          "weight": 16,
-          "persists": true
-        },
         {
           "name": "HDMicroCell",
           "weight": 8,
@@ -1081,11 +1116,6 @@
         },
         {
           "name": "HDZM94Mag",
-          "weight": 1,
-          "persists": true
-        },
-        {
-          "name": "BrontornisSpawner",
           "weight": 1,
           "persists": true
         }
@@ -1308,6 +1338,11 @@
           "persists": true
         },
         {
+          "name": "FlechetteShellPickup",
+          "weight": 8,
+          "persists": true
+        },
+        {
           "name": "HDSlugSpeedloader",
           "weight": 4,
           "persists": true
@@ -1345,6 +1380,11 @@
         },
         {
           "name": "SlugBoxPickup",
+          "weight": 8,
+          "persists": true
+        },
+        {
+          "name": "FlechetteShellBoxPickup",
           "weight": 8,
           "persists": true
         },
@@ -1445,6 +1485,11 @@
       "tableName": "BackpackReplaces",
       "entries": [
         {
+          "name": "VirFannyPack",
+          "weight": 32,
+          "persis": true
+        },
+        {
           "name": "UaS_WildAssaultPack",
           "weight": 16,
           "persists": true
@@ -1457,6 +1502,11 @@
         {
           "name": "HDCoreWildBackpack",
           "weight": 4,
+          "persists": true
+        },
+        {
+          "name": "VirBombBag",
+          "weight": 3,
           "persists": true
         },
         {
@@ -1607,6 +1657,11 @@
       "tableName": "InfraredReplaces",
       "entries": [
         {
+          "name": "HDPocketLamp",
+          "chance": 16,
+          "persists": true
+        },
+        {
           "name": "WildFlareGun",
           "weight": 10,
           "persists": true
@@ -1617,19 +1672,8 @@
           "persists": true
         },
         {
-          "name": "HDMicroCell",
-          "weight": 4,
-          "persists": true
-        },
-        {
           "name": "MicroCellFlashlightRandom",
           "chance": 3,
-          "persists": true
-        },
-        {
-          "name": "HDBattery",
-          "weight": 2,
-          "chance": 128,
           "persists": true
         },
         {
@@ -1744,6 +1788,12 @@
           "name": "HDFirstAidSpray",
           "weight": 3,
           "chance": 128,
+          "persists": true
+        },
+        {
+          "name": "VirBurnHeal",
+          "weight": 3,
+          "chance": 96,
           "persists": true
         },
         {

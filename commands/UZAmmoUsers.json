@@ -107,6 +107,7 @@
                 "RIReaper",
                 "SavageAutoReloader",
                 "SpeenRunLoader",
+                "VirE54",
                 "ZS_UMS_AUTOMAG"
             ]
         },
@@ -123,7 +124,8 @@
             "ammoName": "HD069BoreAmmo",
             "users": [
                 "HDAurochs",
-                "HDShotPistol"
+                "HDShotPistol",
+                "VirQueen"
             ]
         },
         {
@@ -310,7 +312,10 @@
                 "HDZorcher",
                 "MinervaChaingun",
                 "PlasmaBuster",
-                "RubyMaser"
+                "RubyMaser",
+                "VirBatteryDynamo",
+                "VirNailgun",
+                "VirVaswani"
             ]
         },
         {
@@ -358,6 +363,12 @@
             ]
         },
         {
+            "ammoName": "HDFlechetteShellAmmo",
+            "users": [
+                "UZSPAS"
+            ]
+        },
+        {
             "ammoName": "HDGarand3006Clip",
             "users": [
                 "HDGarand"
@@ -393,7 +404,11 @@
                 "HDCharger",
                 "HDFlashlight",
                 "HDStunGun",
-                "PhazerPistol"
+                "PhazerPistol",
+                "VirBatteryDynamo",
+                "VirNailPistol",
+                "VirSatya",
+                "VirVaswani"
             ]
         },
         {
@@ -555,7 +570,8 @@
             "ammoName": "Reusable069Box",
             "users": [
                 "HDAurochs",
-                "HDShotPistol"
+                "HDShotPistol",
+                "VirQueen"
             ]
         },
         {
@@ -571,6 +587,7 @@
             "ammoName": "Reusable20mmGrenadeBox",
             "users": [
                 "HDTaronga",
+                "VirE54",
                 "WAN_MA76C"
             ]
         },
@@ -742,6 +759,12 @@
             ]
         },
         {
+            "ammoName": "ReusableFlechetteShellBox",
+            "users": [
+                "UZSPAS"
+            ]
+        },
+        {
             "ammoName": "ReusableLessLethalBox",
             "users": [
                 "LLHunter"
@@ -810,13 +833,15 @@
         {
             "ammoName": "Savage300Ammo",
             "users": [
-                "Savage99SniperRifle"
+                "Savage99SniperRifle",
+                "VirE54"
             ]
         },
         {
             "ammoName": "Savage300Brass",
             "users": [
-                "Savage99SniperRifle"
+                "Savage99SniperRifle",
+                "VirE54"
             ]
         },
         {
@@ -876,9 +901,24 @@
             ]
         },
         {
+            "ammoName": "VirBentNailAmmo",
+            "users": [
+                "NailReloader"
+            ]
+        },
+        {
+            "ammoName": "VirNailAmmo",
+            "users": [
+                "VirNailgun",
+                "VirNailPistol"
+            ]
+        },
+        {
             "ammoName": "WAN_20mmGrenadeAmmo",
             "users": [
-                "HDTaronga"
+                "HDTaronga",
+                "VirE54",
+                "WAN_MA76C"
             ]
         },
         {

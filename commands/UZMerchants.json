@@ -1012,51 +1012,51 @@
             {
               "item": "LeetAttachment_Scope",
               "icon": "",
-              "diplsayName": "$MERCH_TAG_ATTACHMENT_SCOPE",
+              "displayName": "$MERCH_TAG_ATTACH_SCOPE",
               "basePrice": 100,
-              "flavorText": "$MERCH_FLAVOR_ATTACHMENT_SCOPE"
+              "flavorText": "$MERCH_FLAVOR_ATTACH_SCOPE"
             },
             {
               "item": "LeetAttachment_Silencer",
               "icon": "",
-              "diplsayName": "$MERCH_TAG_ATTACHMENT_SILENCER",
+              "displayName": "$MERCH_TAG_ATTACH_SILENCER",
               "basePrice": 100,
-              "flavorText": "$MERCH_FLAVOR_ATTACHMENT_SILENCER"
+              "flavorText": "$MERCH_FLAVOR_ATTACH_SILENCER"
             },
             {
               "item": "LeetAttachment_UBGL",
               "icon": "",
-              "diplsayName": "$MERCH_TAG_ATTACHMENT_UBGL",
+              "displayName": "$MERCH_TAG_ATTACH_UBGL",
               "basePrice": 100,
-              "flavorText": "$MERCH_FLAVOR_ATTACHMENT_UBGL"
+              "flavorText": "$MERCH_FLAVOR_ATTACH_UBGL"
             },
             {
               "item": "LeetAttachment_Parts",
               "icon": "",
-              "diplsayName": "$MERCH_TAG_ATTACHMENT_PARTS",
+              "displayName": "$MERCH_TAG_ATTACH_PARTS",
               "basePrice": 100,
-              "flavorText": "$MERCH_FLAVOR_ATTACHMENT_PARTS"
+              "flavorText": "$MERCH_FLAVOR_ATTACH_PARTS"
             },
             {
               "item": "LeetAttachment_Reflex",
               "icon": "",
-              "diplsayName": "$MERCH_TAG_ATTACHMENT_REFLEX",
+              "displayName": "$MERCH_TAG_ATTACH_REFLEX",
               "basePrice": 100,
-              "flavorText": "$MERCH_FLAVOR_ATTACHMENT_REFLEX"
+              "flavorText": "$MERCH_FLAVOR_ATTACH_REFLEX"
             },
             {
               "item": "LeetAttachment_Sear",
               "icon": "",
-              "diplsayName": "$MERCH_TAG_ATTACHMENT_SEAR",
+              "displayName": "$MERCH_TAG_ATTACH_SEAR",
               "basePrice": 100,
-              "flavorText": "$MERCH_FLAVOR_ATTACHMENT_SEAR"
+              "flavorText": "$MERCH_FLAVOR_ATTACH_SEAR"
             },
             {
               "item": "LeetAttachment_Disassembly",
               "icon": "",
-              "diplsayName": "$MERCH_TAG_ATTACHMENT_DISASSEMBLY",
+              "displayName": "$MERCH_TAG_ATTACH_DISASSEMBLY",
               "basePrice": 100,
-              "flavorText": "$MERCH_FLAVOR_ATTACHMENT_DISASSEMBLY"
+              "flavorText": "$MERCH_FLAVOR_ATTACH_DISASSEMBLY"
             },
             {
               "item": "HDFieldAssemblyKit",
@@ -1125,6 +1125,15 @@
               "basePrice": 50,
               "chance": 0.45,
               "flavorText": "$MERCH_FLAVOR_45ACP"
+            },
+            {
+              "item": "Reusable50AMBox",
+              "amount": 1,
+              "icon": "50AMX0",
+              "displayName": "$MERCH_TAG_50AM",
+              "basePrice": 50,
+              "chance": 0.25,
+              "flavorText": "$MERCH_FLAVOR_50AM"
             }
           ]
         },
@@ -1149,6 +1158,14 @@
               "flavorText": "$MERCH_FLAVOR_12GFLARE"
             },
             {
+              "item": "ReusableFlechetteShellBox",
+              "amount": 1,
+              "icon": "SFBXA0",
+              "displayName": "$MERCH_TAG_FLECHETTESHELL",
+              "basePrice": 35,
+              "flavorText": "$MERCH_FLAVOR_FLECHETTESHELL"
+            },
+            {
               "item": "ReusableSlugBox",
               "amount": 1,
               "icon": "SLBXA0",
@@ -1163,14 +1180,6 @@
               "displayName": "$MERCH_TAG_XSHELL",
               "basePrice": 45,
               "flavorText": "$MERCH_FLAVOR_XSHELL"
-            },
-            {
-              "item": "ReusableFlechetteShellBox",
-              "amount": 1,
-              "icon": "SFBXA0",
-              "displayName": "$MERCH_TAG_FLECHETTESHELL",
-              "basePrice": 45,
-              "flavorText": "$MERCH_FLAVOR_FLECHETTESHELL"
             }
           ]
         },
@@ -1185,13 +1194,12 @@
               "flavorText": "$MERCH_FLAVOR_BRONTOROUND"
             },
             {
-              "item": "Reusable4mmBox",
+              "item": "Reusable7mmBox",
               "amount": 1,
-              "icon": "4BOXA0",
-              "displayName": "$MERCH_TAG_4MM",
-              "basePrice": 320,
-              "chance": 0.4,
-              "flavorText": "$MERCH_FLAVOR_4MM"
+              "icon": "7BOXA0",
+              "displayName": "$MERCH_TAG_7MM",
+              "basePrice": 50,
+              "flavorText": "$MERCH_FLAVOR_7MM"
             },
             {
               "item": "Reusable50OMGBox",
@@ -1202,12 +1210,13 @@
               "flavorText": "$MERCH_FLAVOR_50OMG"
             },
             {
-              "item": "Reusable7mmBox",
+              "item": "Reusable4mmBox",
               "amount": 1,
-              "icon": "7BOXA0",
-              "displayName": "$MERCH_TAG_7MM",
-              "basePrice": 50,
-              "flavorText": "$MERCH_FLAVOR_7MM"
+              "icon": "4BOXA0",
+              "displayName": "$MERCH_TAG_4MM",
+              "basePrice": 320,
+              "chance": 0.4,
+              "flavorText": "$MERCH_FLAVOR_4MM"
             }
           ]
         },
@@ -1322,11 +1331,25 @@
               "flavorText": "$MERCH_FLAVOR_HELZINGMAG"
             },
             {
+              "item": "HDAJMMag",
+              "icon": "AJMMB0",
+              "displayName": "$MERCH_TAG_AJMMAG",
+              "basePrice": 6,
+              "flavorText": "$MERCH_FLAVOR_AJMMAG"
+            },
+            {
               "item": "HDColtMag7",
               "icon": "CMG7A0",
               "displayName": "$MERCH_TAG_COLT1911MAG",
               "basePrice": 7,
               "flavorText": "$MERCH_FLAVOR_COLT1911MAG"
+            },
+            {
+              "item": "HD50AM_Mag",
+              "icon": "50AMA0",
+              "displayName": "$MERCH_TAG_AUTOMAGMAG",
+              "basePrice": 7,
+              "flavorText": "$MERCH_FLAVOR_AUTOMAGMAG"
             },
             {
               "item": "HD9mMag15",
@@ -1433,7 +1456,7 @@
               "item": "HD_CAWSMag",
               "icon": "CWSMA0",
               "displayName": "$MERCH_TAG_CAWSMAG",
-              "basePrice": 200,
+              "basePrice": 20,
               "flavorText": "$MERCH_FLAVOR_CAWSMAG"
             }
           ]
@@ -1747,25 +1770,11 @@
               "flavorText": "$MERCH_FLAVOR_FLAREGUNMETAL"
             },
             {
-              "item": "HDFP45",
-              "icon": "LIBPA0",
-              "displayName": "$MERCH_TAG_FP45",
-              "basePrice": 90,
-              "flavorText": "$MERCH_FLAVOR_FP45"
-            },
-            {
               "item": "HDPistol",
               "icon": "PISTA0",
               "displayName": "$MERCH_TAG_PISTOL",
               "basePrice": 100,
               "flavorText": "$MERCH_FLAVOR_PISTOL"
-            },
-            {
-              "item": "HushPuppyPistol",
-              "icon": "HUSHA0",
-              "displayName": "$MERCH_TAG_HUSHPUPPY",
-              "basePrice": 150,
-              "flavorText": "$MERCH_FLAVOR_HUSHPUPPY"
             },
             {
               "item": "HDBoxCannon",
@@ -1789,11 +1798,25 @@
               "flavorText": "$MERCH_FLAVOR_UMSAUTOMAG"
             },
             {
+              "item": "HDAJM",
+              "icon": "AJMPA0",
+              "displayName": "$MERCH_TAG_AJM",
+              "basePrice": 200,
+              "flavorText": "$MERCH_FLAVOR_AJM"
+            },
+            {
               "item": "HD_AutoMag",
               "icon": "5MCPC0",
               "displayName": "$MERCH_TAG_AUTOMAG",
               "basePrice": 220,
               "flavorText": "$MERCH_FLAVOR_AUTOMAG"
+            },
+            {
+              "item": "HDUSP",
+              "icon": "USPGY0",
+              "displayName": "$MERCH_TAG_USP45",
+              "basePrice": 250,
+              "flavorText": "$MERCH_FLAVOR_USP45"
             },
             {
               "item": "HDMK23SOCOM",
@@ -1810,11 +1833,11 @@
               "flavorText": "$MERCH_FLAVOR_HELZING"
             },
             {
-              "item": "HDUSP",
-              "icon": "USPGY0",
-              "displayName": "$MERCH_TAG_USP45",
-              "basePrice": 350,
-              "flavorText": "$MERCH_FLAVOR_USP45"
+              "item": "HD_AutoMag",
+              "icon": "5MCPC0",
+              "displayName": "$MERCH_TAG_AUTOMAG",
+              "basePrice": 320,
+              "flavorText": "$MERCH_FLAVOR_AUTOMAG"
             }
           ]
         },
@@ -1930,11 +1953,11 @@
               "flavorText": "$MERCH_FLAVOR_SLAYER"
             },
             {
-              "item": "ExplosiveHunter",
-              "icon": "XLSPA0",
-              "displayName": "$MERCH_TAG_XHUNTER",
-              "basePrice": 180,
-              "flavorText": "$MERCH_FLAVOR_XHUNTER"
+              "item": "HDGreely",
+              "icon": "GSGPA0",
+              "displayName": "$MERCH_TAG_GREELY",
+              "basePrice": 160,
+              "flavorText": "$MERCH_FLAVOR_GREELY"
             },
             {
               "item": "Hunter",
@@ -1963,34 +1986,6 @@
               "displayName": "$MERCH_TAG_REAPER",
               "basePrice": 250,
               "flavorText": "$MERCH_FLAVOR_REAPER"
-            },
-            {
-              "item": "HDGreely",
-              "icon": "GSGPA0",
-              "displayName": "$MERCH_TAG_GREELY",
-              "basePrice": 260,
-              "flavorText": "$MERCH_FLAVOR_GREELY"
-            },
-            {
-              "item": "HD_CAWSGUN",
-              "icon": "CWSPA0",
-              "displayName": "$MERCH_TAG_CAWSGUN",
-              "basePrice": 350,
-              "flavorText": "$MERCH_FLAVOR_CAWSGUN"
-            },
-            {
-              "item": "HDSix12",
-              "icon": "STBFA0",
-              "displayName": "$MERCH_TAG_SIX12",
-              "basePrice": 520,
-              "flavorText": "$MERCH_FLAVOR_SIX12"
-            },
-            {
-              "item": "HDBarracuda",
-              "icon": "BSABA0",
-              "displayName": "$MERCH_TAG_BARRACUDA",
-              "basePrice": 750,
-              "flavorText": "$MERCH_FLAVOR_BARRACUDA"
             }
           ]
         },
@@ -2005,18 +2000,18 @@
               "flavorText": "$MERCH_FLAVOR_BPX"
             },
             {
-              "item": "HDLotus",
-              "icon": "RRVLA0",
-              "displayName": "$MERCH_TAG_LOTUS",
-              "basePrice": 250,
-              "flavorText": "$MERCH_FLAVOR_LOTUS"
-            },
-            {
               "item": "HDLeverGun",
               "icon": "LVGPZ0",
               "displayName": "$MERCH_TAG_LEVERGUN",
-              "basePrice": 260,
+              "basePrice": 250,
               "flavorText": "$MERCH_FLAVOR_LEVERGUN"
+            },
+            {
+              "item": "HDLotus",
+              "icon": "RRVLA0",
+              "displayName": "$MERCH_TAG_LOTUS",
+              "basePrice": 320,
+              "flavorText": "$MERCH_FLAVOR_LOTUS"
             },
             {
               "item": "HD_M14Short",
@@ -2050,6 +2045,13 @@
               "displayName": "$MERCH_TAG_FRONTIERSMAN",
               "basePrice": 450,
               "flavorText": "$MERCH_FLAVOR_FRONTIERSMAN"
+            },
+            {
+              "item": "HDSurvivalistRifleFNV",
+              "icon": "CSSPA0",
+              "displayName": "$MERCH_TAG_AUTOMAG",
+              "basePrice": 450,
+              "flavorText": "$MERCH_FLAVOR_AUTOMAG"
             },
             {
               "item": "HDWyvern",
@@ -2306,6 +2308,13 @@
               "flavorText": "$MERCH_FLAVOR_D93"
             },
             {
+              "item": "HDCBT",
+              "icon": "CBTXA0",
+              "displayName": "$MERCH_TAG_CBT",
+              "basePrice": 330,
+              "flavorText": "$MERCH_FLAVOR_CBT"
+            },
+            {
               "item": "HDLisa",
               "icon": "TOMPA0",
               "displayName": "$MERCH_TAG_LISA",
@@ -2524,7 +2533,7 @@
             {
               "item": "HDBlurSphere",
               "icon": "SOULA0",
-              "displayName": "$MERCH_TAG_BLURSSPHERE",
+              "displayName": "$MERCH_TAG_BLURSPHERE",
               "basePrice": 250,
               "flavorText": "$MERCH_FLAVOR_BLURSPHERE"
             },

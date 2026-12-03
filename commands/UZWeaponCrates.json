@@ -11,7 +11,6 @@
         "BossRifleButItsTheWorst",
         "DuckHunter",
         "FragCannon",
-        "HD_AutoMag",
         "HD_FlintlockPistol",
         "HD_LEET_AA12",
         "HD_M5165",
@@ -22,12 +21,10 @@
         "HDAurochs",
         "HDBitch",
         "HDBlackhawk",
-        "HDCBT",
         "HDCGM25_WEP",
         "HDCharger",
         "HDCoyote",
         "HDCurrawong",
-        "HDDMR",
         "HDFireAxe",
         "HDFireExtinguisher",
         "HDFoG",
@@ -52,7 +49,6 @@
         "HDSingleActionRevolver",
         "HDStreetSweeper",
         "HDStunGun",
-        "HDSurvivalistRifleFNV",
         "HDTaronga",
         "HDTerminatorSG",
         "HDTT33Pistol",
@@ -64,7 +60,8 @@
         "LLHunter",
         "NoScopeBoss",
         "PhazerPistol",
-        "RIKhleb",
+        "RIBrontoBuddy",
+        "RIThompson",
         "Savage99SniperRifle"
     ]
 }

@@ -158,7 +158,9 @@
         {
             "ammoName": "HD4GBAmmo",
             "users": [
-                "HDCurrawong"
+                "HD4GBBlaster",
+                "HDCurrawong",
+                "RIKhleb"
             ]
         },
         {
@@ -172,7 +174,14 @@
             ]
         },
         {
-            "ammoName": "HD4GSAmmo"
+            "ammoName": "HD4GSAmmo",
+            "users": [
+                "HD4GBBlaster",
+                "HDDestroyer",
+                "HDOneFourth",
+                "HDShredder",
+                "RIKhleb"
+            ]
         },
         {
             "ammoName": "HD500SWHeavyAmmo",
@@ -196,7 +205,7 @@
             "ammoName": "HD50AM_Ammo",
             "users": [
                 "HD_AutoMag",
-                "HDLeverGun",
+                "HDSurvivalistRifleFNV",
                 "HDViper"
             ]
         },
@@ -238,6 +247,7 @@
             "users": [
                 "HD_M14Short",
                 "HexaNoScopeBoss",
+                "NoScopeBoss",
                 "ObrozzPistol"
             ]
         },
@@ -245,6 +255,7 @@
             "ammoName": "HD7mMag",
             "users": [
                 "HD_M14Short",
+                "HDShredder",
                 "IronsLiberatorRifle"
             ]
         },
@@ -352,14 +363,16 @@
             "ammoName": "HDExplosiveShellAmmo",
             "users": [
                 "ExplosiveHunter",
-                "MetalFireBlooper"
+                "MetalFireBlooper",
+                "UZSPAS"
             ]
         },
         {
             "ammoName": "HDFlareAmmo",
             "users": [
                 "FireBlooper",
-                "MetalFireBlooper"
+                "MetalFireBlooper",
+                "UZSPAS"
             ]
         },
         {
@@ -395,7 +408,8 @@
         {
             "ammoName": "HDLLShellAmmo",
             "users": [
-                "LLHunter"
+                "LLHunter",
+                "UZSPAS"
             ]
         },
         {
@@ -462,11 +476,14 @@
             "ammoName": "HDRevolverAmmo",
             "users": [
                 "COP357Pistol",
+                "HDAJM",
                 "HDBlackjack",
                 "HDColt355",
                 "HDDEagle",
                 "HDHelzing",
+                "HDLeverGun",
                 "HDNyx",
+                "HDRevolver",
                 "HDScopedRevolver",
                 "HDSnubNoseRevolver"
             ]
@@ -503,6 +520,8 @@
                 "HDBlackjack",
                 "HDCombatShotgun",
                 "HDGreely",
+                "HDJackMauler",
+                "HDOneFourth",
                 "HDSix12",
                 "HDStreetSweeper",
                 "HDTerminatorSG",
@@ -514,12 +533,19 @@
             ]
         },
         {
+            "ammoName": "HDShredderBox",
+            "users": [
+                "HDShredder"
+            ]
+        },
+        {
             "ammoName": "HDSlugAmmo",
             "users": [
                 "HDAltis",
                 "HDAuto5",
                 "HDBarracuda",
                 "HDGreely",
+                "HDOneFourth",
                 "HDPDFour",
                 "HDSix12",
                 "MetalFireBlooper"
@@ -556,7 +582,10 @@
             ]
         },
         {
-            "ammoName": "HEATAmmo"
+            "ammoName": "HEATAmmo",
+            "users": [
+                "HDRL"
+            ]
         },
         {
             "ammoName": "PB_HDSteyrACRMag",
@@ -606,8 +635,13 @@
         {
             "ammoName": "Reusable355Box",
             "users": [
+                "COP357Pistol",
+                "HDAJM",
+                "HDBlackjack",
                 "HDColt355",
+                "HDDEagle",
                 "HDHelzing",
+                "HDLeverGun",
                 "HDNyx",
                 "HDRevolver",
                 "HDScopedRevolver",
@@ -641,7 +675,8 @@
             "ammoName": "Reusable4GaShellBox",
             "users": [
                 "HD4GBBlaster",
-                "HDCurrawong"
+                "HDCurrawong",
+                "RIKhleb"
             ]
         },
         {
@@ -660,7 +695,7 @@
             "ammoName": "Reusable50AMBox",
             "users": [
                 "HD_AutoMag",
-                "HDLeverGun",
+                "HDSurvivalistRifleFNV",
                 "HDViper"
             ]
         },
@@ -712,6 +747,7 @@
                 "HexaNoScopeBoss",
                 "IronsLiberatorRifle",
                 "LiberatorRifle",
+                "NoScopeBoss",
                 "ObrozzPistol",
                 "WAN_MA75B"
             ]
@@ -748,14 +784,16 @@
             "ammoName": "ReusableExplosiveShellBox",
             "users": [
                 "ExplosiveHunter",
-                "MetalFireBlooper"
+                "MetalFireBlooper",
+                "UZSPAS"
             ]
         },
         {
             "ammoName": "ReusableFlareBox",
             "users": [
                 "FireBlooper",
-                "MetalFireBlooper"
+                "MetalFireBlooper",
+                "UZSPAS"
             ]
         },
         {
@@ -767,7 +805,8 @@
         {
             "ammoName": "ReusableLessLethalBox",
             "users": [
-                "LLHunter"
+                "LLHunter",
+                "UZSPAS"
             ]
         },
         {
@@ -816,6 +855,7 @@
                 "SawedSlayer",
                 "ScopedSlayer",
                 "Slayer",
+                "UZSPAS",
                 "Wan_WSTEM5"
             ]
         },
@@ -827,7 +867,8 @@
                 "HDBarracuda",
                 "HDGreely",
                 "HDPDFour",
-                "HDSix12"
+                "HDSix12",
+                "UZSPAS"
             ]
         },
         {
@@ -848,6 +889,7 @@
             "ammoName": "SevenMilAmmo",
             "users": [
                 "BossRifleButItsTheWorst",
+                "HDDestroyer",
                 "HD_FNFAL",
                 "HD_M14Short",
                 "HD_M60",
@@ -855,6 +897,7 @@
                 "HDFrontier",
                 "HDLotus",
                 "HDMicrogun",
+                "HDShredder",
                 "HexaNoScopeBoss",
                 "IronsLiberatorRifle",
                 "NoScopeBoss",
@@ -922,10 +965,16 @@
             ]
         },
         {
-            "ammoName": "Wan_ThuRKTAmmo"
+            "ammoName": "Wan_ThuRKTAmmo",
+            "users": [
+                "HDMultiMissileLauncher"
+            ]
         },
         {
-            "ammoName": "Wan_TortRKTAmmo"
+            "ammoName": "Wan_TortRKTAmmo",
+            "users": [
+                "HDMultiMissileLauncher"
+            ]
         }
     ]
 }

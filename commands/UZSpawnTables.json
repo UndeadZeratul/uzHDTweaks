@@ -380,6 +380,12 @@
           "persists": true
         },
         {
+          "name": "HDAJM",
+          "weight": 20,
+          "chance": 16,
+          "persists": true
+        },
+        {
           "name": "HDColt1911",
           "weight": 15,
           "chance": 16,
@@ -443,6 +449,16 @@
           "name": "HDNCT",
           "weight": 1,
           "chance": 16,
+          "persists": true
+        }
+      ]
+    },
+    {
+      "spawnName": "FR2Extinguisher",
+      "entries": [
+        {
+          "name": "HDFireExtinguisher",
+          "weight": 1,
           "persists": true
         }
       ]
@@ -824,16 +840,6 @@
       ]
     },
     {
-      "spawnName": "LiberatorRandom",
-      "entries": [
-        {
-          "name": "LiberatorRandom",
-          "weight": 1,
-          "persists": true
-        }
-      ]
-    },
-    {
       "spawnName": "Pistol",
       "tableName": "PistolReplaces",
       "entries": [
@@ -883,6 +889,11 @@
           "persists": true
         },
         {
+          "name": "AJMSpawn",
+          "weight": 5,
+          "persists": true
+        },
+        {
           "name": "HDColt1911Spawn",
           "weight": 5,
           "persists": true
@@ -926,6 +937,11 @@
         {
           "name": "PlasmaBuster",
           "weight": 10,
+          "persists": true
+        },
+        {
+          "name": "HDCBT",
+          "weight": 8,
           "persists": true
         },
         {
@@ -1166,6 +1182,11 @@
           "persists": true
         },
         {
+          "name": "HDAJMMag",
+          "weight": 3,
+          "persists": true
+        },
+        {
           "name": "HDUSPMag",
           "weight": 3,
           "persists": true
@@ -1384,7 +1405,7 @@
           "persists": true
         },
         {
-          "name": "FlechetteShellBoxPickup",
+          "name": "HDFlechetteShellBoxPickup",
           "weight": 8,
           "persists": true
         },
@@ -4530,6 +4551,12 @@
       "tableName": "DarkSectorSpawnerReplaces",
       "entries": [
         {
+          "name": "RatSpawner",
+          "weight": 4096,
+          "chance": 4,
+          "persists": true
+        },
+        {
           "name": "DecoPusher",
           "weight": 2048,
           "chance": 4,
@@ -4575,6 +4602,12 @@
       "tableName": "DarkerSectorSpawnerReplaces",
       "entries": [
         {
+          "name": "RatSpawner",
+          "weight": 2048,
+          "chance": 4,
+          "persists": true
+        },
+        {
           "name": "HDFloodLight",
           "weight": 1024,
           "chance": 8,
@@ -4611,6 +4644,12 @@
       "spawnName": "DarkestSectorSpawner",
       "tableName": "DarkestSectorSpawnerReplaces",
       "entries": [
+        {
+          "name": "RatSpawner",
+          "weight": 1024,
+          "chance": 4,
+          "persists": true
+        },
         {
           "name": "HDFloodLight",
           "weight": 512,
@@ -5325,786 +5364,6 @@
         {
           "name": "GibMonster",
           "chance": 51,
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadZombieStormtrooper",
-      "tableName": "Critters.DeadZombieStormTrooperRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadZombieAutoStormtrooper",
-      "tableName": "Critters.DeadZombieAutoStormtrooperRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadZombieSemiStormtrooper",
-      "tableName": "Critters.DeadZombieSemiStormtrooperRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadZombieSMGStormtrooper",
-      "tableName": "Critters.DeadZombieSMGStormtrooperRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadJackboot",
-      "tableName": "Critters.DeadJackbootRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadJackAndJillboot",
-      "tableName": "Critters.DeadJackAndJillbootRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadUndeadJackbootman",
-      "tableName": "Critters.DeadUndeadJackbootmanRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadZombieShotgunner",
-      "tableName": "Critters.DeadZombieShotgunnerRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadFighterImp",
-      "tableName": "Critters.DeadFighterImpRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadHealerImp",
-      "tableName": "Critters.DeadHealerImpRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadMageImp",
-      "tableName": "Critters.DeadMageImpRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadBabuin",
-      "tableName": "Critters.DeadBabuinRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadSpecBabuin",
-      "tableName": "Critters.DeadSpecBabuinRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadSpectre",
-      "tableName": "Critters.DeadSpectreRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadFlyZapper",
-      "tableName": "Critters.DeadFlyZapperRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadBabuinito",
-      "tableName": "Critters.DeadBabuinitoRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadSpecBabuinito",
-      "tableName": "Critters.DeadSpecBabuinitoRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "PistolZombiemanCorpse",
-      "tableName": "Critters.PistolZombiemanCorpseRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "SawnoffZombiemanCorpse",
-      "tableName": "Critters.SawnoffZombiemanCorpseRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "Dead_ZombieLadyCleaver",
-      "tableName": "Critters.Dead_ZombieLadyCleaverRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "Dead_ZombieLadyKnife",
-      "tableName": "Critters.Dead_ZombieLadyKnifeRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "Dead_ZombieLadySyringe",
-      "tableName": "Critters.Dead_ZombieLadySyringeRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "Dead_ZombieLadyWrench",
-      "tableName": "Critters.Dead_ZombieLadyWrenchRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "Dead_ZombieAxe",
-      "tableName": "Critters.Dead_ZombieAxeRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "Dead_ZombieChainsaw",
-      "tableName": "Critters.Dead_ZombieChainsawRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "Dead_ZombieCrowbar",
-      "tableName": "Critters.Dead_ZombieCrowbarRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "Dead_ZombieHammer",
-      "tableName": "Critters.Dead_ZombieHammerRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadCombatJackboot",
-      "tableName": "Critters.DeadCombatJackbootRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadDoomedJackboot",
-      "tableName": "Critters.DeadDoomedJackbootRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadDoomedJackAndJillboot",
-      "tableName": "Critters.DeadDoomedJackAndJillbootRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadDoomedZombieShotgunner",
-      "tableName": "Critters.DeadDoomedZombieShotgunnerRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadRiotCopZombie",
-      "tableName": "Critters.DeadRiotCopZombieRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadZombieDog",
-      "tableName": "Critters.DeadZombieDogRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadSpecZombieDog",
-      "tableName": "Critters.DeadSpecZombieDogRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadRifleman",
-      "tableName": "Critters.DeadRiflemanRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "ReallyDeadRifleman",
-      "tableName": "Critters.ReallyDeadRiflemanRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "DeadRiflemanCrouched",
-      "tableName": "Critters.DeadRiflemanCrouchedRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "ReallyDeadRiflemanCrouched",
-      "tableName": "Critters.ReallyDeadRiflemanCrouchedRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDHeadsStickBase",
-      "tableName": "Critters.HDHeadsStickBaseRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDHeadsStickOld",
-      "tableName": "Critters.HDHeadsStickOldRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDHeadStickBase",
-      "tableName": "Critters.HDHeadStickBaseRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDHeadStickBlack",
-      "tableName": "Critters.HDHeadStickBlackRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDHeadStickOld",
-      "tableName": "Critters.HDHeadStickOldRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDHeadStick",
-      "tableName": "Critters.HDHeadStickRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDTwitchStick",
-      "tableName": "Critters.HDTwitchStickRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDTwitchHang",
-      "tableName": "Critters.HDTwitchHangRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDTwitchHangNS",
-      "tableName": "Critters.HDTwitchHangNSRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDHTNoGuts",
-      "tableName": "Critters.HDHTNoGutsRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDHTLkDown",
-      "tableName": "Critters.HDHTLkDownRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDHTLkUp",
-      "tableName": "Critters.HDHTLkUpRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDHTNoBrain",
-      "tableName": "Critters.HDHTNoBrainRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDHTSkull",
-      "tableName": "Critters.HDHTSkullRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDMt2",
-      "tableName": "Critters.HDMt2RatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDMt3",
-      "tableName": "Critters.HDMt3RatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDMt4",
-      "tableName": "Critters.HDMt4RatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDMt5",
-      "tableName": "Critters.HDMt5RatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDMt2NS",
-      "tableName": "Critters.HDMt2NSRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDMt3NS",
-      "tableName": "Critters.HDMt3NSRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDMt4NS",
-      "tableName": "Critters.HDMt4NSRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
-          "persists": true,
-          "replaces": false
-        }
-      ]
-    },
-    {
-      "spawnName": "HDMt5NS",
-      "tableName": "Critters.HDMt5NSRatSpawns",
-      "replaces": false,
-      "entries": [
-        {
-          "name": "RatSpawner",
-          "chance": "#rat_corpse_spawn_bias",
           "persists": true,
           "replaces": false
         }

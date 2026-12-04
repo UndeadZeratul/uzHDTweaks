@@ -1338,13 +1338,6 @@
               "flavorText": "$MERCH_FLAVOR_AJMMAG"
             },
             {
-              "item": "HDColtMag7",
-              "icon": "CMG7A0",
-              "displayName": "$MERCH_TAG_COLT1911MAG",
-              "basePrice": 7,
-              "flavorText": "$MERCH_FLAVOR_COLT1911MAG"
-            },
-            {
               "item": "HD50AM_Mag",
               "icon": "50AMA0",
               "displayName": "$MERCH_TAG_AUTOMAGMAG",
@@ -1784,11 +1777,11 @@
               "flavorText": "$MERCH_FLAVOR_BOXCANNON"
             },
             {
-              "item": "HDColt1911",
-              "icon": "M191A0",
-              "displayName": "$MERCH_TAG_COLT1911",
+              "item": "HDUSP",
+              "icon": "USPGY0",
+              "displayName": "$MERCH_TAG_USP45",
               "basePrice": 150,
-              "flavorText": "$MERCH_FLAVOR_COLT1911"
+              "flavorText": "$MERCH_FLAVOR_USP45"
             },
             {
               "item": "ZS_UMS_AUTOMAG",
@@ -1805,32 +1798,11 @@
               "flavorText": "$MERCH_FLAVOR_AJM"
             },
             {
-              "item": "HD_AutoMag",
-              "icon": "5MCPC0",
-              "displayName": "$MERCH_TAG_AUTOMAG",
-              "basePrice": 220,
-              "flavorText": "$MERCH_FLAVOR_AUTOMAG"
-            },
-            {
-              "item": "HDUSP",
-              "icon": "USPGY0",
-              "displayName": "$MERCH_TAG_USP45",
-              "basePrice": 250,
-              "flavorText": "$MERCH_FLAVOR_USP45"
-            },
-            {
               "item": "HDMK23SOCOM",
               "icon": "M2SPA0",
               "displayName": "$MERCH_TAG_MK23SOCOM",
               "basePrice": 250,
               "flavorText": "$MERCH_FLAVOR_MK23SOCOM"
-            },
-            {
-              "item": "HDHelzing",
-              "icon": "HMPTA0",
-              "displayName": "$MERCH_TAG_HELZING",
-              "basePrice": 280,
-              "flavorText": "$MERCH_FLAVOR_HELZING"
             },
             {
               "item": "HD_AutoMag",
@@ -2049,9 +2021,9 @@
             {
               "item": "HDSurvivalistRifleFNV",
               "icon": "CSSPA0",
-              "displayName": "$MERCH_TAG_AUTOMAG",
+              "displayName": "$MERCH_TAG_SURVIVALISTRIFLE",
               "basePrice": 450,
-              "flavorText": "$MERCH_FLAVOR_AUTOMAG"
+              "flavorText": "$MERCH_FLAVOR_SURVIVALISTRIFLE"
             },
             {
               "item": "HDWyvern",
@@ -2532,7 +2504,7 @@
             },
             {
               "item": "HDBlurSphere",
-              "icon": "SOULA0",
+              "icon": "PINSA0",
               "displayName": "$MERCH_TAG_BLURSPHERE",
               "basePrice": 250,
               "flavorText": "$MERCH_FLAVOR_BLURSPHERE"

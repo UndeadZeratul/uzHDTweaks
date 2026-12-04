@@ -95,8 +95,13 @@
       "spawnName": "HDCasingBits",
       "entries": [
         {
+          "name": "SpentRadiCola",
+          "weight": 32,
+          "persists": true
+        },
+        {
           "name": "HDSpent9mm",
-          "weight": 24,
+          "weight": 15,
           "persists": true
         },
         {
@@ -106,21 +111,6 @@
         },
         {
           "name": "HDSpent45ACP",
-          "weight": 9,
-          "persists": true
-        },
-        {
-          "name": "Reusable45ACPBoxEmpty",
-          "weight": 9,
-          "persists": true
-        },
-        {
-          "name": "HDSpentExplosiveShell",
-          "weight": 9,
-          "persists": true
-        },
-        {
-          "name": "ReusableExplosiveShellBoxEmpty",
           "weight": 9,
           "persists": true
         },
@@ -135,48 +125,8 @@
           "persists": true
         },
         {
-          "name": "ReusableShellBoxEmpty",
-          "weight": 9,
-          "persists": true
-        },
-        {
-          "name": "ReusableFlechetteShellBoxEmpty",
-          "weight": 9,
-          "persists": true
-        },
-        {
           "name": "HDSpentSlug",
           "weight": 9,
-          "persists": true
-        },
-        {
-          "name": "ReusableSlugBoxEmpty",
-          "weight": 9,
-          "persists": true
-        },
-        {
-          "name": "HD4mmMagEmpty",
-          "weight": 8,
-          "persists": true
-        },
-        {
-          "name": "HDFumblingShell",
-          "weight": 8,
-          "persists": true
-        },
-        {
-          "name": "HDFumblingFlechetteShell",
-          "weight": 8,
-          "persists": true
-        },
-        {
-          "name": "HDTrogEmptyMag",
-          "weight": 8,
-          "persists": true
-        },
-        {
-          "name": "ReusableFlareBoxEmpty",
-          "weight": 8,
           "persists": true
         },
         {
@@ -185,28 +135,168 @@
           "persists": true
         },
         {
+          "name": "HDSpentExplosiveShell",
+          "weight": 5,
+          "persists": true
+        },
+        {
+          "name": "HDSpentExplosiveShell",
+          "weight": 5,
+          "persists": true
+        },
+        {
+          "name": "HDSpent4GB",
+          "weight": 3,
+          "persists": true
+        },
+        {
+          "name": "HDSpent4GS",
+          "weight": 3,
+          "persists": true
+        },
+        {
           "name": "HDSpent50OMG",
           "weight": 3,
           "persists": true
         },
         {
+          "name": "TerrorCasing",
+          "weight": 1,
+          "persists": true
+        }
+      ]
+    },
+    {
+      "spawnName": "HDDroppedMags",
+      "entries": [
+        {
+          "name": "HD4mmMagEmpty",
+          "weight": 10,
+          "persists": true
+        },
+        {
+          "name": "HDTrogEmptyMag",
+          "weight": 8,
+          "persists": true
+        },
+        {
+          "name": "HDMicroCellEmpty",
+          "weight": 8,
+          "persists": true
+        },
+        {
+          "name": "HDCellpackEmpty",
+          "weight": 8,
+          "persists": true
+        },
+        {
           "name": "HD9mClipEmpty",
-          "weight": 3,
+          "weight": 5,
           "persists": true
         },
         {
           "name": "HDPistolEmptyMag",
-          "weight": 3,
+          "weight": 5,
           "persists": true
         },
         {
           "name": "HDSMGEmptyMag",
+          "weight": 5,
+          "persists": true
+        },
+        {
+          "name": "HDAJMMagEmpty",
+          "weight": 4,
+          "persists": true
+        },
+        {
+          "name": "HD355EmptyMag",
+          "weight": 4,
+          "persists": true
+        },
+        {
+          "name": "HDColt9mmMag25_Empty",
+          "weight": 4,
+          "persists": true
+        },
+        {
+          "name": "HDMAC10_Mag_Empty",
           "weight": 3,
           "persists": true
         },
         {
-          "name": "Reusable9mmBoxEmpty",
+          "name": "RIThompsonEmptyBoxMag",
           "weight": 3,
+          "persists": true
+        },
+        {
+          "name": "RIThompsonEmptyDrumMag",
+          "weight": 3,
+          "persists": true
+        },
+        {
+          "name": "RIReapM8EmptyMag",
+          "weight": 3,
+          "persists": true
+        },
+        {
+          "name": "RIReapD20EmptyMag",
+          "weight": 3,
+          "persists": true
+        },
+        {
+          "name": "HDSlugSpeedloaderEmpty",
+          "weight": 3,
+          "persists": true
+        },
+        {
+          "name": "HD50AM_Mag_Empty",
+          "weight": 2,
+          "persists": true
+        },
+        {
+          "name": "LiberatorEmptyMag",
+          "weight": 2,
+          "persists": true
+        },
+        {
+          "name": "HD_FALMag_Empty",
+          "weight": 2,
+          "persists": true
+        },
+        {
+          "name": "HDZM94EmptyMag",
+          "weight": 1,
+          "persists": true
+        }
+      ]
+    },
+    {
+      "spawnName": "HDEmptyAmmoboxes",
+      "entries": [
+        {
+          "name": "Reusable9mmBoxEmpty",
+          "weight": 9,
+          "persists": true
+        },
+        {
+          "name": "ReusableShellBoxEmpty",
+          "weight": 9,
+          "persists": true
+        },
+        {
+          "name": "ReusableFlareBoxEmpty",
+          "weight": 8,
+          "persists": true
+        },
+        {
+          "name": "Reusable4mmBoxEmpty",
+          "weight": 5,
+          "persists": true
+        },
+        {
+          "name": "ReusableFlechetteShellBoxEmpty",
+          "weight": 5,
           "persists": true
         },
         {
@@ -215,12 +305,17 @@
           "persists": true
         },
         {
-          "name": "HD355EmptyMag",
-          "weight": 2,
+          "name": "Reusable45ACPBoxEmpty",
+          "weight": 3,
           "persists": true
         },
         {
-          "name": "Reusable4mmBoxEmpty",
+          "name": "ReusableSlugBoxEmpty",
+          "weight": 3,
+          "persists": true
+        },
+        {
+          "name": "ReusableExplosiveShellBoxEmpty",
           "weight": 2,
           "persists": true
         },
@@ -230,28 +325,17 @@
           "persists": true
         },
         {
-          "name": "HDFumblingShell",
-          "weight": 1,
-          "persists": true
-        },
-        {
-          "name": "TerrorCasing",
-          "weight": 1,
-          "persists": true
-        },
-        {
           "name": "Reusable7mmBoxEmpty",
+          "weight": 2,
+          "persists": true
+        },
+        {
+          "name": "Reusable4gaShellBoxEmpty",
           "weight": 1,
           "persists": true
         },
         {
-          "name": "LiberatorEmptyMag",
-          "weight": 1,
-          "chance": 96,
-          "persists": true
-        },
-        {
-          "name": "HDZM94EmptyMag",
+          "name": "Reusable50AMBoxEmpty",
           "weight": 1,
           "persists": true
         },
@@ -263,21 +347,81 @@
       ]
     },
     {
+      "spawnName": "HDFumbledRounds",
+      "entries": [
+        {
+          "name": "HDLoose9mm",
+          "weight": 9,
+          "persists": true
+        },
+        {
+          "name": "ZM66DroppedRound",
+          "weight": 8,
+          "persists": true
+        },
+        {
+          "name": "HDLoose45ACP",
+          "weight": 6,
+          "persists": true
+        },
+        {
+          "name": "HDFumblingShell",
+          "weight": 5,
+          "persists": true
+        },
+        {
+          "name": "HDFumblingFlechetteShell",
+          "weight": 5,
+          "persists": true
+        },
+        {
+          "name": "HDFumblingSlug",
+          "weight": 5,
+          "persists": true
+        },
+        {
+          "name": "HDLoose7mm",
+          "weight": 4,
+          "persists": true
+        },
+        {
+          "name": "HDLoose7mmRecast",
+          "weight": 4,
+          "persists": true
+        },
+        {
+          "name": "HDLoose50AM",
+          "weight": 3,
+          "persists": true
+        },
+        {
+          "name": "HDFumblingExplosiveShell",
+          "weight": 3,
+          "persists": true
+        },
+        {
+          "name": "HDFumbling4GB",
+          "weight": 2,
+          "persists": true
+        },
+        {
+          "name": "HDFumbling4GS",
+          "weight": 2,
+          "persists": true
+        },
+        {
+          "name": "HDFumbling50OMG",
+          "weight": 1,
+          "persists": true
+        }
+      ]
+    },
+    {
       "spawnName": "HDGoreBits",
       "entries": [
         {
           "name": "SmallBloodPool",
           "weight": 16,
-          "persists": true
-        },
-        {
-          "name": "BarrelGibs",
-          "weight": 8,
-          "persists": true
-        },
-        {
-          "name": "SpentRadiCola",
-          "weight": 6,
           "persists": true
         },
         {
@@ -386,12 +530,6 @@
           "persists": true
         },
         {
-          "name": "HDColt1911",
-          "weight": 15,
-          "chance": 16,
-          "persists": true
-        },
-        {
           "name": "HDFP45",
           "weight": 15,
           "chance": 16,
@@ -449,6 +587,41 @@
           "name": "HDNCT",
           "weight": 1,
           "chance": 16,
+          "persists": true
+        }
+      ]
+    },
+    {
+      "spawnName": "DecoPusher",
+      "entries": [
+        {
+          "type": "nested",
+          "name": "HDGoreBits",
+          "weight": 10,
+          "persists": true
+        },
+        {
+          "type": "nested",
+          "name": "HDCasingBits",
+          "weight": 5,
+          "persists": true
+        },
+        {
+          "type": "nested",
+          "name": "HDEmptyAmmoboxes",
+          "weight": 3,
+          "persists": true
+        },
+        {
+          "type": "nested",
+          "name": "HDDroppedMags",
+          "weight": 2,
+          "persists": true
+        },
+        {
+          "type": "nested",
+          "name": "HDFumbledRounds",
+          "weight": 1,
           "persists": true
         }
       ]
@@ -894,11 +1067,6 @@
           "persists": true
         },
         {
-          "name": "HDColt1911Spawn",
-          "weight": 5,
-          "persists": true
-        },
-        {
           "name": "HD_Uragan5Spawn",
           "weight": 5,
           "persists": true
@@ -1147,11 +1315,6 @@
           "persists": true
         },
         {
-          "name": "HDPDFourMag",
-          "weight": 10,
-          "persists": true
-        },
-        {
           "name": "HDTrogMag",
           "weight": 10,
           "persists": true
@@ -1162,13 +1325,13 @@
           "persists": true
         },
         {
-          "name": "HD9mMag15",
+          "name": "HDPDFourMag",
           "weight": 5,
           "persists": true
         },
         {
-          "name": "HDColtMag7",
-          "weight": 4,
+          "name": "HD9mMag15",
+          "weight": 5,
           "persists": true
         },
         {
@@ -1187,17 +1350,17 @@
           "persists": true
         },
         {
-          "name": "HDUSPMag",
+          "name": "HDColt9mmMag25",
           "weight": 3,
+          "persists": true
+        },
+        {
+          "name": "HDUSPMag",
+          "weight": 2,
           "persists": true
         },
         {
           "name": "HDMK23SOCOM_Mag",
-          "weight": 3,
-          "persists": true
-        },
-        {
-          "name": "HDColt9mmMag25",
           "weight": 2,
           "persists": true
         },
@@ -1217,7 +1380,7 @@
           "persists": true
         },
         {
-          "name": "HD_FALMag",
+          "name": "HD50AM_Mag",
           "weight": 1,
           "persists": true
         }
@@ -2574,7 +2737,7 @@
         {
           "type": "nested",
           "name": "MeleeZombieSpawner",
-          "weight": 5,
+          "weight": 10,
           "persists": true
         },
         {
@@ -2599,7 +2762,7 @@
       "entries": [
         {
           "name": "ZombieSMGStormtrooper",
-          "weight": 5,
+          "weight": 15,
           "persists": true
         },
         {
@@ -4358,24 +4521,27 @@
       "entries": [
         {
           "type": "nested",
-          "name": "MedikitReplaces",
+          "name": "StimpackReplaces",
           "weight": 20,
           "persists": true
         },
         {
           "type": "nested",
-          "name": "StimpackReplaces",
+          "name": "MedikitReplaces",
           "weight": 10,
           "persists": true
         },
         {
-          "type": "nested",
           "name": "HDHealingPotion",
           "weight": 5,
           "persists": true
         },
         {
-          "type": "nested",
+          "name": "VirShieldBadge",
+          "weight": 3,
+          "persists": true
+        },
+        {
           "name": "ShieldCore",
           "weight": 2,
           "persists": true
@@ -4456,13 +4622,6 @@
         {
           "type": "nested",
           "name": "HDAB",
-          "weight": 10,
-          "chance": 32,
-          "persists": true
-        },
-        {
-          "type": "nested",
-          "name": "LeetAttachment_Spawner",
           "weight": 5,
           "chance": 64,
           "persists": true
@@ -4470,21 +4629,21 @@
         {
           "name": "HDWeaponCrate",
           "weight": 3,
-          "chance": 96,
+          "chance": 112,
           "persists": true
         },
         {
           "type": "nested",
           "name": "BackpackReplaces",
           "weight": 2,
-          "chance": 128,
+          "chance": 160,
           "persists": true
         },
         {
           "type": "nested",
           "name": "CivvieDropper",
           "weight": 1,
-          "chance": 192,
+          "chance": 208,
           "persists": true
         },
         {
@@ -4501,9 +4660,16 @@
       "tableName": "BrightestSectorSpawnerReplaces",
       "entries": [
         {
+          "type": "nested",
+          "name": "UZ.MeleeZombieMan",
+          "weight": 64,
+          "chance": 16,
+          "persists": true
+        },
+        {
           "name": "DecoPusher",
           "weight": 1,
-          "chance": 1,
+          "chance": 32,
           "persists": true
         }
       ]
@@ -4513,9 +4679,16 @@
       "tableName": "BrighterSectorSpawnerReplaces",
       "entries": [
         {
+          "type": "nested",
+          "name": "UZ.MeleeZombieMan",
+          "weight": 64,
+          "chance": 16,
+          "persists": true
+        },
+        {
           "name": "DecoPusher",
           "weight": 1,
-          "chance": 1,
+          "chance": 16,
           "persists": true
         }
       ]
@@ -4524,6 +4697,13 @@
       "spawnName": "BrightSectorSpawner",
       "tableName": "BrightSectorSpawnerReplaces",
       "entries": [
+        {
+          "type": "nested",
+          "name": "UZ.MeleeZombieMan",
+          "weight": 64,
+          "chance": 16,
+          "persists": true
+        },
         {
           "name": "DecoPusher",
           "weight": 4,
